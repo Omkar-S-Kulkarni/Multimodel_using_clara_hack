@@ -1,0 +1,24 @@
+{
+    "diagnosis_prob": 1.0,
+    "ehr_feature_importance": {
+        "Age": 0.19821780920028687,
+        "Gender_F": 0.024410635232925415,
+        "Gender_M": 0.2847527265548706,
+        "Diagnosis_Healthy": -0.012113511562347412,
+        "Diagnosis_Hypertension": 0.29907721281051636,
+        "Diagnosis_Diabetes": -0.22626598179340363
+    },
+    "labs_contribution": {
+        "Hemoglobin": 13.5,
+        "WBC": 6200,
+        "Platelets": 250000
+    },
+    "notes_highlights": [
+        "[SEP]",
+        "[CLS]",
+        "##rin",
+        "smoking",
+        "prescribed"
+    ],
+    "image_heatmap_path": "outputs/gradcam_heatmap.png"
+}

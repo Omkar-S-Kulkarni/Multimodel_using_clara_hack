@@ -1,0 +1,95 @@
+# -------------------
+# Python
+# -------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# -------------------
+# Virtual Environments
+# -------------------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# -------------------
+# Jupyter / Colab
+# -------------------
+.ipynb_checkpoints
+*.ipynb_convert
+*.ipynb_bak
+
+# -------------------
+# Data & Models
+# -------------------
+data/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.db
+*.sqlite
+*.jsonl
+*.npz
+*.npy
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.weights
+
+# -------------------
+# Logs & Outputs
+# -------------------
+logs/
+*.log
+*.out
+*.err
+wandb/
+mlruns/
+checkpoints/
+runs/
+
+# -------------------
+# IDE / Editors
+# -------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -------------------
+# OS-specific
+# -------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# -------------------
+# Other
+# -------------------
+*.tmp
+*.bak
+*.swp
+*.tar
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z

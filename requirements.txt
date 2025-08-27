@@ -1,0 +1,48 @@
+# Core scientific + ML
+numpy
+pandas
+scikit-learn
+scipy
+
+# Deep learning
+torch
+torchvision
+torchaudio
+
+# Medical imaging
+pydicom
+SimpleITK
+nibabel
+opencv-python
+
+# NLP / text processing
+transformers
+nltk
+sentencepiece
+
+# Signal processing
+wfdb
+mne
+
+# Data handling & utils
+matplotlib
+seaborn
+tqdm
+jupyter
+notebook
+
+# NVIDIA Clara / MONAI (medical AI)
+monai
+nvidia-pyindex
+nvidia-pip
+
+
+timm
+pillow
+gradio
+fastapi
+uvicorn[standard]
+requests
+sentencepiece
+ftfy
+einops

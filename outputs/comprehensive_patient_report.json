@@ -1,0 +1,73 @@
+{
+  "patient_summary": {
+    "age": 45.0,
+    "gender": "Male",
+    "existing_conditions": [
+      "Diabetes"
+    ]
+  },
+  "model_info": {
+    "architecture": "Multimodal CNN-MLP Fusion",
+    "modalities": [
+      "Medical Imaging",
+      "EHR",
+      "Clinical Notes",
+      "Lab Results"
+    ],
+    "total_parameters": 2091141,
+    "trainable_parameters": 2091141
+  },
+  "prediction": {
+    "disease_probability": 0.4908,
+    "risk_level": "Medium",
+    "confidence_score": 0.0184
+  },
+  "medical_interpretation": {
+    "risk_assessment": "Medium",
+    "probability_score": 0.49078941345214844,
+    "contributing_factors": [],
+    "clinical_recommendations": [
+      "Schedule follow-up appointment within 2 weeks",
+      "Lifestyle modifications advised (diet, exercise)"
+    ]
+  },
+  "lab_results": {},
+  "interpretability": {
+    "clinical_notes_highlights": [
+      "smoking",
+      "prescribed",
+      "patient",
+      ".",
+      "."
+    ],
+    "ehr_feature_importance": {
+      "Age": -0.018979817628860474,
+      "Gender_M": -0.036071375012397766,
+      "Diagnosis_Hypertension": -0.023644540458917618,
+      "Diagnosis_Diabetes": -0.005219335667788982,
+      "Diagnosis_Heart_Disease": -0.047661349177360535,
+      "Family_History_Heart_Disease": 0.026254013180732727,
+      "Smoking_Current": -0.0017339708283543587
+    },
+    "text_feature_weight": 8.177840936696157e-05,
+    "labs_feature_importance": {},
+    "gradcam_visualization_path": "outputs\\gradcam_heatmap.png"
+  },
+  "data_summary": {
+    "image_shape": [
+      1,
+      1,
+      224,
+      224
+    ],
+    "ehr_features": 7,
+    "text_embedding_dim": 768,
+    "lab_features": 0
+  },
+  "technical_details": {
+    "framework": "PyTorch",
+    "text_model": "BERT-base-uncased",
+    "image_preprocessing": "Clara/MONAI",
+    "fusion_strategy": "Attention-based Fusion"
+  }
+}
